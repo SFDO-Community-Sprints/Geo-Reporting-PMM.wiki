@@ -17,14 +17,14 @@
 ## Problem 2 - Assigning a contact to a program metric
 
 ### User Story 1
-    As an end user, I need to report on how many constituents received services and live in certain zip codes. 
+> As an end user, I need to report on how many constituents received services and live in certain zip codes. 
     
-Solution: Report grouped by Zipcode
+> Solution: Report grouped by Zipcode
         If the zipcodes doesn't exist on contact, there's not much we can do.
     
 Story Complication: I need report on the number of constituents that received services at the county level.
     
-Solution: NPSP has an Address custom object that gets Geocoded OOTB. That object is only connected to the Account. However, in a household account model, this Address record is related to the Contact. The NPSP Address object returns a good amount of data from the API in the API response field. You can report off of the Address record and reference the "County Name" record 
+>Solution: NPSP has an Address custom object that gets Geocoded OOTB. That object is only connected to the Account. However, in a household account model, this Address record is related to the Contact. The NPSP Address object returns a good amount of data from the API in the API response field. You can report off of the Address record and reference the "County Name" record 
 
 ### User Story 2:
     As a end user, often times a service is delivered in a specific place and I need track the number of deliveries given at that place.
