@@ -54,7 +54,7 @@ Solution: Create reference objects in org and map constituent records to those o
 > Concerns 
 >> Polygon definition strings are too long for the text field their imported in to (490k characters)
 >> Works for geographies that are simpler (squares/rectangles). Census Blocks are a good example. 
->> Concerns around size and scalability of loading Census Blocks. There are 11M in America, that nets out to 22GB of storage. 
+>> Concerns around size and scalability of loading Census Blocks. There are 11M in America, that nets out to roughly 22GB of storage. 
 
 ## Problem 4 - Visualizing the geographic reporting
 
