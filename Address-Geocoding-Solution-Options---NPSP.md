@@ -5,5 +5,6 @@ Enhancements to this functionality might include:
 - allowing the verification to run on custom or PMM objects, possibly by modifying the Address record or allowing it to run on other similar custom objects.
 - including data verification services in donated or discounted Salesforce products that non-profits can receive.
 
-Currently the data returned by the address verification services varies slightly depending on the service. Generally speaking, the following data is returned (sample data is from Smarty Streets):
+Currently the data returned by the address verification services varies slightly depending on the service. Generally speaking, the following data is returned: [Sample data is returned from Smarty Streets] (https://docs.google.com/spreadsheets/d/1aFxwAptDLdn8pydvckB2QXQEoRmoTTqsi_hORS09pxg/edit?usp=sharing)
+
 
