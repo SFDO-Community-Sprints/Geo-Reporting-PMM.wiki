@@ -17,8 +17,7 @@
 ## Problem 2 - Assigning a contact to a program metric
 
 ### User Story 1
-> As an end user, I need to report on how many constituents received services and live in certain zip codes. 
-    
+As an end user, I need to report on how many constituents received services and live in certain zip codes.    
 > Solution: Report grouped by Zipcode
         If the zipcodes doesn't exist on contact, there's not much we can do.
     
@@ -27,22 +26,21 @@ Story Complication: I need report on the number of constituents that received se
 >Solution: NPSP has an Address custom object that gets Geocoded OOTB. That object is only connected to the Account. However, in a household account model, this Address record is related to the Contact. The NPSP Address object returns a good amount of data from the API in the API response field. You can report off of the Address record and reference the "County Name" record 
 
 ### User Story 2:
-    As a end user, often times a service is delivered in a specific place and I need track the number of deliveries given at that place.
-    
-Solution: Service places are logged as Organization accounts in NPSP, create a lookup to the Organization account on the service delivery record. 
+As a end user, often times a service is delivered in a specific place and I need track the number of deliveries given at that place.   
+>Solution: Service places are logged as Organization accounts in NPSP, create a lookup to the Organization account on the service delivery record. 
 
-### User story 3: As an end user, I need to track and report on the current address of a contact at time of service delivery to have accurate point-in time data. 
-    
-Solution: Create an address field on the Service Delivery object and assign the contact's household accounts current address at the time of the Service Delivery creation. 
+### User story 3: 
+As an end user, I need to track and report on the current address of a contact at time of service delivery to have accurate point-in time data. 
+>Solution: Create an address field on the Service Delivery object and assign the contact's household accounts current address at the time of the Service Delivery creation. 
 
 ### What we tried: 
 * We didn't end up attempting to implement any of these solutions this time around. 
 
 ## Problem 3 - Assigning contact to a geography not accessible in OOTB functionality.
 
-### User story 4: As an end user, I need to track and report on the constituents living within certain Metropolitan Statistical Areas. 
-    
-Solution: Create reference objects in org and map constituent records to those objects for consistent and automated reporting. 
+### User story 4: 
+As an end user, I need to track and report on the constituents living within certain Metropolitan Statistical Areas. 
+>Solution: Create reference objects in org and map constituent records to those objects for consistent and automated reporting. 
 
 ### What we did:  
 
