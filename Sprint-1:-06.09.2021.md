@@ -65,6 +65,7 @@ Solution: Create reference objects in org and map constituent records to those o
 ## Next Steps    
 * Would be valuable to identify the Minimums and Maximum Longitudes and Latitudes for each polygon to filter queries by. 
 * Include test data as scratch org dependencies. 
+* Attempt to implement the NPSP Address Verification in scratch org to access some of API response data and create report. 
 * Proposal for idea-exchange around NPSP address functionality
 > * Decouple, or create a separate package with the Address object and Address verification functionality.
 > * Standardize data coming back from the various address verification services.
