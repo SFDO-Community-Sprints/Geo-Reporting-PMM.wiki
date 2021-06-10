@@ -65,5 +65,5 @@ As an end user, I need to track and report on the constituents living within cer
 * Include test data as scratch org dependencies. 
 * Attempt to implement the NPSP Address Verification in scratch org to access some of API response data and create report. 
 * Proposal for idea-exchange around NPSP address functionality
-> * Decouple, or create a separate package with the Address object and Address verification functionality.
-> * Standardize data coming back from the various address verification services.
+> 1. Decouple, or create a separate package with the Address object and Address verification functionality.
+> 2. Standardize data coming back from the various address verification services.
