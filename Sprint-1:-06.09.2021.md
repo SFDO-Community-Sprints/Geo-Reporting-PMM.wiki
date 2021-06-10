@@ -2,7 +2,7 @@
 
 ## Workstreams 
 
-### Learn about out-of-the-bo geocode capability and implications 
+### Learn about out-of-the-box geocode capability and implications 
 * 
 
 ### Develop functionality to find a single geographic point within a polygon 
