@@ -1,1 +1,19 @@
-asdfd
+API Name	Detail
+WKT	WKT
+STATEFP	String(2)
+COUNTYFP	String(3)
+COUNTYNS	String(8)
+GEOID	String(5)
+NAME	String(100)
+NAMELSAD	String(100)
+LSAD	String(2)
+CLASSFP	String(2)
+MTFCC	String(5)
+CSAFP	String(3)
+CBSAFP	String(5)
+METDIVFP	String(5)
+FUNCSTAT	String(1)
+ALAND	Integer64(14)
+AWATER	Integer64(14)
+INTPTLAT	String(11)
+INTPTLON	String(12)
