@@ -10,6 +10,7 @@ The goal of the POC is gather and utilize Geocode data using a free 3rd party ap
 ## Instructions
 * Install Galigeo app from the aapexchange
 * Follow instructions in documentation [Galigeo Documentation](https://galigeo-for-salesforce.github.io/components-integration)
+* You can either use the included Visualforce pages or create a new Visualforce page as described in the documentation
 
 
 
