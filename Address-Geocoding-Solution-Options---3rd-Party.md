@@ -3,6 +3,8 @@ The goal of the POC is gather and utilize Geocode data using a free 3rd party ap
 Our assumptions are:
 * The org has installed the PMM Module
 * 
+3rd party app: [Geocode & Mapping: map records and verify addresses (Starter Ed.) By Galigeo](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N30000000q66zEAA)
+Galigeo Documentation
 
 1. It is possible to bring latitude and longitude information based on a pre-populated address information
 2. It is possible to search for an address and populate and needed information to display correctly on the map
