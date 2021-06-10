@@ -1,19 +1,13 @@
-API Name	Detail
-WKT	WKT
-STATEFP	String(2)
-COUNTYFP	String(3)
-COUNTYNS	String(8)
-GEOID	String(5)
-NAME	String(100)
-NAMELSAD	String(100)
-LSAD	String(2)
-CLASSFP	String(2)
-MTFCC	String(5)
-CSAFP	String(3)
-CBSAFP	String(5)
-METDIVFP	String(5)
-FUNCSTAT	String(1)
-ALAND	Integer64(14)
-AWATER	Integer64(14)
-INTPTLAT	String(11)
-INTPTLON	String(12)
+FIELD LABELSORTED ASCENDING	SORTFIELD NAME	SORTDATA TYPE	SORTCONTROLLING FIELD	SORTINDEXED	Actions
+Created By	CreatedById	Lookup(User)		False	
+Geographic Defination Name	Name	Text(80)		True	
+Geographic ID	Geographic_ID__c	Text(50) (External ID) (Unique Case Insensitive)		True	
+Internal Point	Internal_Point__c	Geolocation		False	
+Land Area	Land_Area__c	Number(14, 0)		False	
+Last Modified By	LastModifiedById	Lookup(User)		False	
+Owner	OwnerId	Lookup(User,Group)		True	
+Parent Geography	Parent_Geography_Definition__c	Lookup(Geography Definition)		True	
+Polygon	Polygon__c	Long Text Area(131072)		False	
+Secondary Name	Secondary_Name__c	Text(50)		False	
+Type	Type__c	Picklist		False	
+Water Area	Water_Area__c	Number(14, 0)	
