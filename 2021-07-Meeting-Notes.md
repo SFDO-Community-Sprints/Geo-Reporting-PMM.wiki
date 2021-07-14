@@ -1,4 +1,3 @@
-* How do we store polygons in Salesforce?
 * Jon S. identified the Minimums and Maximum Longitudes and Latitudes for each polygon to filter queries by. This is a batch job that works only on create.
 * Jon S. will write documentation on Apex Code.
 * Justin will create test data sets for the following use cases and define the number of records and size of records.
